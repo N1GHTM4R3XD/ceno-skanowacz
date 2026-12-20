@@ -407,7 +407,7 @@
     "avatarColor": "#D97706",
     "produkty": [
       {
-        "nazwa": "Orly Breathable  lakier do paznokci, Heart Beet",
+        "nazwa": "ORLY",
         "zdjecie_url": "https://pro-fra-s3-productsassets.rossmann.pl/product_1_large/2075021_1280_720_1727388665.webp",
         "kategoria": "Inne",
         "waluta": "PLN",
@@ -453,7 +453,7 @@
     "avatarUrl": ""
   },
   "_meta": {
-    "ostatnia_synchronizacja": "2026-12-19T18:13:01.771Z",
+    "ostatnia_synchronizacja": "2026-12-20T10:01:08.030Z",
     "status": "czesciowy_blad",
     "sprawdzono": 14,
     "sukces": 6,
